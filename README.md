@@ -1,7 +1,7 @@
 # Stella-Alchemistry
 Personal additions, QoL upgrades, and endgame EMC sinks built on top of **ProjectE** and **Project Expansion** (formerly ProjectEX).
 
-> **Disclaimer:** Made with AI. Balance is neither included nor considered.
+> **Disclaimer:** Made with AI. Balance is neither included nor considered. all ideas are from me, a human.
 
 ---
 
